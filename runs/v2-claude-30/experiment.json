@@ -1,0 +1,266 @@
+{
+  "mode": "hybrid",
+  "calls": 30,
+  "attempts": 40,
+  "estimated_spend_ceiling_usd": 3.0,
+  "config": {
+    "revision": "2.0",
+    "hybrid_exception": "Instructor permission reported by user. MOS differential pair required.",
+    "objective": "Minimize driven internal dissipation among electrically feasible, stability-screened candidates. Report rail power independently.",
+    "max_calls": 30,
+    "max_attempts": 45,
+    "pricing": {
+      "model": "claude-opus-5-5",
+      "input_usd_mtok": 4,
+      "output_usd_mtok": 20,
+      "verified": "2026-12-03",
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    "baseline": {
+      "stage": "sink",
+      "pair": "CD4007",
+      "driver": "3906",
+      "parallel": 2,
+      "cm_pf": 47,
+      "rb": 33000,
+      "r2": 100000,
+      "r3": 1000,
+      "r1": 330,
+      "rsense": 3300,
+      "re": 0.22,
+      "deg": 0,
+      "local_rf": 0,
+      "rg": 220000,
+      "rf": 880000,
+      "front": 5,
+      "rail": 5,
+      "output_family": "BD135/136"
+    },
+    "choices": {
+      "stage": [
+        "sink",
+        "push_pull"
+      ],
+      "pair": [
+        "CD4007",
+        "2N7000"
+      ],
+      "driver": [
+        "3906",
+        "2907A"
+      ],
+      "parallel": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        12
+      ],
+      "cm_pf": [
+        10,
+        22,
+        47,
+        100
+      ],
+      "rb": [
+        4700,
+        10000,
+        22000,
+        33000,
+        47000
+      ],
+      "r2": [
+        10000,
+        33000,
+        68000,
+        100000
+      ],
+      "r3": [
+        100,
+        220,
+        470,
+        1000
+      ],
+      "r1": [
+        100,
+        220,
+        330,
+        470
+      ],
+      "rsense": [
+        47,
+        330,
+        1000,
+        3300
+      ],
+      "re": [
+        0.1,
+        0.22,
+        0.47
+      ],
+      "deg": [
+        0,
+        100,
+        220,
+        470
+      ],
+      "local_rf": [
+        0,
+        10000,
+        22000,
+        33000,
+        47000,
+        68000,
+        82000,
+        100000,
+        150000,
+        220000
+      ],
+      "rg": [
+        220000,
+        270000
+      ],
+      "rf": [
+        820000,
+        880000,
+        1000000,
+        1080000
+      ],
+      "front": [
+        4,
+        4.5,
+        4.75,
+        5
+      ],
+      "rail": [
+        4.5,
+        4.75,
+        5
+      ],
+      "output_family": [
+        "BD135/136",
+        "2222A/2907A"
+      ]
+    },
+    "seeds": [
+      {
+        "cm_pf": 10,
+        "local_rf": 68000,
+        "rb": 10000,
+        "front": 4.75,
+        "rail": 4.75,
+        "rf": 1080000,
+        "parallel": 6
+      },
+      {
+        "cm_pf": 10,
+        "local_rf": 68000,
+        "rb": 10000,
+        "front": 4.75,
+        "rail": 4.75,
+        "rf": 1080000,
+        "parallel": 4
+      },
+      {
+        "cm_pf": 10,
+        "local_rf": 68000,
+        "rb": 10000,
+        "front": 4.75,
+        "rail": 4.75,
+        "rf": 1080000
+      },
+      {
+        "cm_pf": 10,
+        "local_rf": 68000,
+        "rb": 10000,
+        "front": 4.5,
+        "rail": 4.5,
+        "rf": 1080000
+      },
+      {
+        "cm_pf": 10,
+        "local_rf": 47000,
+        "rb": 4700,
+        "front": 4.5,
+        "rail": 4.5,
+        "rf": 1080000
+      },
+      {
+        "cm_pf": 10,
+        "local_rf": 68000,
+        "rb": 22000,
+        "r2": 33000
+      },
+      {
+        "cm_pf": 10,
+        "local_rf": 100000,
+        "rb": 10000,
+        "r2": 33000
+      },
+      {
+        "cm_pf": 10,
+        "local_rf": 47000,
+        "rb": 10000,
+        "r2": 33000
+      },
+      {
+        "stage": "push_pull",
+        "r3": 220
+      },
+      {
+        "cm_pf": 10,
+        "local_rf": 68000,
+        "rb": 10000,
+        "rail": 4.75,
+        "front": 4.75
+      },
+      {
+        "cm_pf": 22,
+        "local_rf": 47000,
+        "rb": 4700
+      },
+      {
+        "cm_pf": 10,
+        "local_rf": 82000,
+        "rb": 22000,
+        "deg": 220
+      },
+      {
+        "cm_pf": 10,
+        "local_rf": 22000,
+        "rb": 4700
+      },
+      {
+        "cm_pf": 10,
+        "local_rf": 150000,
+        "rb": 22000
+      }
+    ],
+    "stability": {
+      "min_phase_margin_deg": 45,
+      "min_gain_margin_db": 6,
+      "cycle_change_v": 0.005
+    },
+    "quantity_policy": "Kit quantities are sourcing information only. Any positive integer output parallel count is allowed. The choices list gives engineering examples. Device count is not a cost or feasibility constraint."
+  },
+  "rules": {
+    "gain_vv": ">=25",
+    "bandwidth_hz": ">200000 differential open loop",
+    "rin_ohm": ">=200000 real, 100 Hz to 100 kHz",
+    "distortion": "H2-H9 each < -30 dBc at 500 mV peak, inverting, 10 kHz",
+    "swing": ">=2 V peak at actual 8 ohm load",
+    "supplies": "positive rails <=5 V",
+    "stability": {
+      "min_phase_margin_deg": 45,
+      "min_gain_margin_db": 6,
+      "cycle_change_v": 0.005
+    },
+    "architecture": "Instructor permission reported by user. MOS differential pair required.",
+    "power": "Minimize driven internal dissipation among electrically feasible, stability-screened candidates. Report rail power independently.",
+    "physical": "Fixed component construction, ratings, physical matching and working hardware require evidence."
+  },
+  "model_sha256": "fe9a1a0b38be8ccb2d96ccfe0d9769d91eba776596e29d7f9c896589bdd7d14c",
+  "code_digest": "501d80c5befdfc64224e4ddf31fde3eb1c8a201b06c80c22e654e7d3af9ec4ab"
+}

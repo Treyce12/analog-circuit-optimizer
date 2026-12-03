@@ -1,0 +1,502 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ecen326 v2 loaded amplifier
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 421
+gain10              =  4.04127e+00
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 421
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 421
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 421
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+front                                      4.5
+driver                                     4.5
+rail                                       4.5
+src                                          0
+port                                         0
+in                                           0
+cp                                     2.26042
+minus                                  2.26042
+fb                                     2.26042
+out                                    2.26042
+tap                                    2.26042
+ref                                       2.25
+xdut.mirror                            2.16529
+xdut.tail                             0.316152
+xdut.x                                 2.48114
+xdut.bias                              2.26315
+xdut.y                                 3.08645
+xdut.drive                             3.80561
+xdut.sinkbase                          1.29134
+xdut.emitter                            4.4716
+xdut.sense                            0.717749
+front2                                     4.5
+rail2                                      4.5
+xopen.mirror                           2.16529
+gm                                     2.26042
+xopen.tail                            0.316152
+xopen.x                                2.48114
+gp                                        2.25
+xopen.bias                             2.26315
+out2                                   2.26042
+xopen.y                                3.08645
+xopen.drive                            3.80561
+xopen.sinkbase                         1.29134
+xopen.emitter                           4.4716
+xopen.sense                           0.717749
+minus2                                 2.26042
+cp2                                    2.26042
+ref2                                      2.25
+acm                                          0
+acp                                          0
+lbp#branch                                   0
+lbm#branch                                   0
+escale#branch                                0
+vgp#branch                                   0
+vgm#branch                                   0
+vor#branch                           -0.291564
+vfr#branch                         -0.00101004
+vsense#branch                      1.54532e-14
+vtest#branch                       1.54532e-14
+vport#branch                                 0
+vin#branch                                   0
+vo#branch                            -0.284028
+vd#branch                          -0.00753547
+vf#branch                          -0.00101004
+
+ Reference value :  2.65150e-06
+ Reference value :  5.43050e-06
+ Reference value :  1.11857e-04
+
+No. of Data Rows : 14225
+Fourier analysis for v(out):
+  No. Harmonics: 10, THD: 0.0917324 %, Gridsize: 200, Interpolation Degree: 1, No. Periods: 1
+
+Harmonic Frequency            Magnitude            Phase                Norm. Mag            Norm. Phase         
+-------- ---------            ---------            -----                ---------            -----------         
+ 0       0                    2.25958049857243     0                    0                    0                   
+ 1       10000                2.01699305399878     179.564483654825     1                    0                   
+ 2       20000                0.000465225700285481 89.4684158243261     0.000230653099852352 -90.096067830499    
+ 3       30000                0.00164916892648636  -170.78649263188     0.000817637385124757 -350.3509762867     
+ 4       40000                0.000610652076633006 98.9134477043218     0.000302753683470729 -80.651035950503    
+ 5       50000                0.00032165172210742  17.4215778020338     0.000159470912143069 -162.14290585279    
+ 6       60000                8.22227139962308e-05 -67.866275466315     4.07649961080533e-05 -247.43075912114    
+ 7       70000                5.0598816726403e-05  -137.42167610567     2.50862622586075e-05 -316.9861597605     
+ 8       80000                2.05282264867339e-05 -88.91948949923      1.01776386616879e-05 -268.48397315405    
+ 9       90000                3.29230269409075e-05 21.5713276276583     1.63228261374704e-05 -157.99315602717    
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+front                                      4.5
+driver                                     4.5
+rail                                       4.5
+src                                          0
+port                                         0
+in                                           0
+cp                                     2.26042
+minus                                  2.26042
+fb                                     2.26042
+out                                    2.26042
+tap                                    2.26042
+ref                                       2.25
+xdut.mirror                            2.16529
+xdut.tail                             0.316152
+xdut.x                                 2.48114
+xdut.bias                              2.26315
+xdut.y                                 3.08645
+xdut.drive                             3.80561
+xdut.sinkbase                          1.29134
+xdut.emitter                            4.4716
+xdut.sense                            0.717749
+front2                                     4.5
+rail2                                      4.5
+xopen.mirror                           2.16529
+gm                                     2.26042
+xopen.tail                            0.316152
+xopen.x                                2.48114
+gp                                        2.25
+xopen.bias                             2.26315
+out2                                   2.26042
+xopen.y                                3.08645
+xopen.drive                            3.80561
+xopen.sinkbase                         1.29134
+xopen.emitter                           4.4716
+xopen.sense                           0.717749
+minus2                                 2.26042
+cp2                                    2.26042
+ref2                                      2.25
+acm                                          0
+acp                                          0
+lbp#branch                                   0
+lbm#branch                                   0
+escale#branch                                0
+vgp#branch                                   0
+vgm#branch                                   0
+vor#branch                           -0.291564
+vfr#branch                         -0.00101004
+vsense#branch                      1.54532e-14
+vtest#branch                       1.54532e-14
+vport#branch                                 0
+vin#branch                                   0
+vo#branch                            -0.284028
+vd#branch                          -0.00753547
+vf#branch                          -0.00101004
+
+ Reference value :  0.00000e+00
+ Reference value :  2.95950e-06
+ Reference value :  5.98350e-06
+ Reference value :  6.01252e-04
+
+No. of Data Rows : 13967
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+front                                      4.5
+driver                                     4.5
+rail                                       4.5
+src                                          0
+port                                         0
+in                                           0
+cp                                     2.26042
+minus                                  2.26042
+fb                                     2.26042
+out                                    2.26042
+tap                                    2.26042
+ref                                       2.25
+xdut.mirror                            2.16529
+xdut.tail                             0.316152
+xdut.x                                 2.48114
+xdut.bias                              2.26315
+xdut.y                                 3.08645
+xdut.drive                             3.80561
+xdut.sinkbase                          1.29134
+xdut.emitter                            4.4716
+xdut.sense                            0.717749
+front2                                     4.5
+rail2                                      4.5
+xopen.mirror                           2.16529
+gm                                     2.26042
+xopen.tail                            0.316152
+xopen.x                                2.48114
+gp                                        2.25
+xopen.bias                             2.26315
+out2                                   2.26042
+xopen.y                                3.08645
+xopen.drive                            3.80561
+xopen.sinkbase                         1.29134
+xopen.emitter                           4.4716
+xopen.sense                           0.717749
+minus2                                 2.26042
+cp2                                    2.26042
+ref2                                      2.25
+acm                                          0
+acp                                          0
+lbp#branch                                   0
+lbm#branch                                   0
+escale#branch                                0
+vgp#branch                                   0
+vgm#branch                                   0
+vor#branch                           -0.291564
+vfr#branch                         -0.00101004
+vsense#branch                      1.54532e-14
+vtest#branch                       1.54532e-14
+vport#branch                                 0
+vin#branch                                   0
+vo#branch                            -0.284028
+vd#branch                          -0.00753547
+vf#branch                          -0.00101004
+
+ Reference value :  1.55775e-06
+ Reference value :  4.50650e-06
+ Reference value :  7.34150e-06
+ Reference value :  1.01660e-05
+ Reference value :  1.26248e-05
+ Reference value :  1.50818e-05
+ Reference value :  1.75020e-05
+ Reference value :  2.00080e-05
+ Reference value :  2.24807e-05
+ Reference value :  2.49955e-05
+ Reference value :  2.74525e-05
+ Reference value :  2.99095e-05
+ Reference value :  3.23752e-05
+ Reference value :  3.49722e-05
+ Reference value :  3.74117e-05
+ Reference value :  3.98302e-05
+ Reference value :  4.22592e-05
+ Reference value :  4.47495e-05
+ Reference value :  4.71820e-05
+ Reference value :  4.96005e-05
+ Reference value :  5.20610e-05
+ Reference value :  5.45355e-05
+ Reference value :  5.69803e-05
+ Reference value :  5.93953e-05
+ Reference value :  6.18418e-05
+ Reference value :  6.42813e-05
+ Reference value :  6.67243e-05
+ Reference value :  6.91428e-05
+ Reference value :  7.15613e-05
+ Reference value :  7.39938e-05
+ Reference value :  7.67273e-05
+ Reference value :  7.91720e-05
+ Reference value :  8.17540e-05
+ Reference value :  8.41910e-05
+ Reference value :  8.66603e-05
+ Reference value :  8.90368e-05
+ Reference value :  9.14640e-05
+ Reference value :  9.39665e-05
+ Reference value :  9.63815e-05
+ Reference value :  9.88175e-05
+ Reference value :  1.01464e-04
+ Reference value :  1.03882e-04
+ Reference value :  1.06343e-04
+ Reference value :  1.08941e-04
+ Reference value :  1.11409e-04
+ Reference value :  1.14020e-04
+ Reference value :  1.16496e-04
+ Reference value :  1.18936e-04
+ Reference value :  1.21345e-04
+ Reference value :  1.23874e-04
+ Reference value :  1.26294e-04
+ Reference value :  1.28772e-04
+ Reference value :  1.31250e-04
+ Reference value :  1.33699e-04
+ Reference value :  1.36168e-04
+ Reference value :  1.38600e-04
+ Reference value :  1.41054e-04
+ Reference value :  1.43436e-04
+ Reference value :  1.45870e-04
+ Reference value :  1.48481e-04
+ Reference value :  1.50920e-04
+ Reference value :  1.53398e-04
+ Reference value :  1.55838e-04
+ Reference value :  1.58276e-04
+ Reference value :  1.60708e-04
+ Reference value :  1.63113e-04
+ Reference value :  1.65536e-04
+ Reference value :  1.67995e-04
+ Reference value :  1.70396e-04
+ Reference value :  1.72892e-04
+ Reference value :  1.75363e-04
+ Reference value :  1.77821e-04
+ Reference value :  1.80299e-04
+ Reference value :  1.82812e-04
+ Reference value :  1.85359e-04
+ Reference value :  1.87809e-04
+ Reference value :  1.90152e-04
+ Reference value :  1.92700e-04
+ Reference value :  1.95220e-04
+ Reference value :  1.97638e-04
+ Reference value :  2.00071e-04
+ Reference value :  2.02489e-04
+ Reference value :  2.04911e-04
+ Reference value :  2.07395e-04
+ Reference value :  2.09824e-04
+ Reference value :  2.12262e-04
+ Reference value :  2.14671e-04
+ Reference value :  2.17335e-04
+ Reference value :  2.19753e-04
+ Reference value :  2.22152e-04
+ Reference value :  2.24641e-04
+ Reference value :  2.27055e-04
+ Reference value :  2.29485e-04
+ Reference value :  2.32019e-04
+ Reference value :  2.34537e-04
+ Reference value :  2.37253e-04
+ Reference value :  2.39667e-04
+ Reference value :  2.42092e-04
+ Reference value :  2.44601e-04
+ Reference value :  2.47048e-04
+ Reference value :  2.49458e-04
+ Reference value :  2.52016e-04
+ Reference value :  2.54485e-04
+ Reference value :  2.57091e-04
+ Reference value :  2.59496e-04
+ Reference value :  2.61970e-04
+ Reference value :  2.64445e-04
+ Reference value :  2.66918e-04
+ Reference value :  2.69360e-04
+ Reference value :  2.71781e-04
+ Reference value :  2.74385e-04
+ Reference value :  2.77143e-04
+ Reference value :  2.79593e-04
+ Reference value :  2.82022e-04
+ Reference value :  2.84475e-04
+ Reference value :  2.86920e-04
+ Reference value :  2.89442e-04
+ Reference value :  2.91927e-04
+ Reference value :  2.94356e-04
+ Reference value :  2.96984e-04
+ Reference value :  2.99431e-04
+ Reference value :  3.01867e-04
+ Reference value :  3.04289e-04
+ Reference value :  3.06714e-04
+ Reference value :  3.09231e-04
+ Reference value :  3.11665e-04
+ Reference value :  3.14194e-04
+ Reference value :  3.16626e-04
+ Reference value :  3.19052e-04
+ Reference value :  3.21477e-04
+ Reference value :  3.23927e-04
+ Reference value :  3.26447e-04
+ Reference value :  3.28922e-04
+ Reference value :  3.31470e-04
+ Reference value :  3.33913e-04
+ Reference value :  3.36432e-04
+ Reference value :  3.38874e-04
+ Reference value :  3.41324e-04
+ Reference value :  3.43728e-04
+ Reference value :  3.46350e-04
+ Reference value :  3.49174e-04
+ Reference value :  3.51628e-04
+ Reference value :  3.54113e-04
+ Reference value :  3.56561e-04
+ Reference value :  3.59001e-04
+ Reference value :  3.61447e-04
+ Reference value :  3.63910e-04
+ Reference value :  3.66347e-04
+ Reference value :  3.68923e-04
+ Reference value :  3.71517e-04
+ Reference value :  3.74201e-04
+ Reference value :  3.76544e-04
+ Reference value :  3.79078e-04
+ Reference value :  3.81483e-04
+ Reference value :  3.83964e-04
+ Reference value :  3.86435e-04
+ Reference value :  3.88906e-04
+ Reference value :  3.91344e-04
+ Reference value :  3.93876e-04
+ Reference value :  3.96354e-04
+ Reference value :  3.98773e-04
+ Reference value :  4.01426e-04
+ Reference value :  4.03904e-04
+ Reference value :  4.06315e-04
+ Reference value :  4.08737e-04
+ Reference value :  4.11215e-04
+ Reference value :  4.13629e-04
+ Reference value :  4.16128e-04
+ Reference value :  4.18581e-04
+ Reference value :  4.21084e-04
+ Reference value :  4.23793e-04
+ Reference value :  4.26554e-04
+ Reference value :  4.29023e-04
+ Reference value :  4.31491e-04
+ Reference value :  4.33944e-04
+ Reference value :  4.36405e-04
+ Reference value :  4.38804e-04
+ Reference value :  4.41247e-04
+ Reference value :  4.43694e-04
+ Reference value :  4.46131e-04
+ Reference value :  4.48781e-04
+ Reference value :  4.51311e-04
+ Reference value :  4.53891e-04
+ Reference value :  4.56403e-04
+ Reference value :  4.59074e-04
+ Reference value :  4.61489e-04
+ Reference value :  4.63904e-04
+ Reference value :  4.66466e-04
+ Reference value :  4.68995e-04
+ Reference value :  4.71424e-04
+ Reference value :  4.73867e-04
+ Reference value :  4.76391e-04
+ Reference value :  4.78871e-04
+ Reference value :  4.81336e-04
+ Reference value :  4.83788e-04
+ Reference value :  4.86196e-04
+ Reference value :  4.88662e-04
+ Reference value :  4.91094e-04
+ Reference value :  4.93621e-04
+ Reference value :  4.96159e-04
+ Reference value :  4.98598e-04
+ Reference value :  5.01090e-04
+ Reference value :  5.03519e-04
+ Reference value :  5.05938e-04
+ Reference value :  5.08505e-04
+ Reference value :  5.10934e-04
+ Reference value :  5.13345e-04
+ Reference value :  5.15802e-04
+ Reference value :  5.18289e-04
+ Reference value :  5.20809e-04
+ Reference value :  5.23420e-04
+ Reference value :  5.25868e-04
+ Reference value :  5.28301e-04
+ Reference value :  5.30765e-04
+ Reference value :  5.33257e-04
+ Reference value :  5.35724e-04
+ Reference value :  5.38496e-04
+ Reference value :  5.41056e-04
+ Reference value :  5.43647e-04
+ Reference value :  5.46170e-04
+ Reference value :  5.48769e-04
+ Reference value :  5.51313e-04
+ Reference value :  5.53756e-04
+ Reference value :  5.56255e-04
+ Reference value :  5.58775e-04
+ Reference value :  5.61169e-04
+ Reference value :  5.63733e-04
+ Reference value :  5.66215e-04
+ Reference value :  5.68701e-04
+ Reference value :  5.71207e-04
+ Reference value :  5.73801e-04
+ Reference value :  5.76230e-04
+ Reference value :  5.78813e-04
+ Reference value :  5.81401e-04
+ Reference value :  5.83925e-04
+ Reference value :  5.86438e-04
+ Reference value :  5.88828e-04
+ Reference value :  5.91222e-04
+ Reference value :  5.93656e-04
+ Reference value :  5.96099e-04
+ Reference value :  5.98541e-04
+ Reference value :  6.00977e-04
+ Reference value :  6.03472e-04
+ Reference value :  6.05968e-04
+ Reference value :  6.08411e-04
+ Reference value :  6.10845e-04
+ Reference value :  6.13276e-04
+ Reference value :  6.15708e-04
+ Reference value :  6.18242e-04
+ Reference value :  6.20661e-04
+ Reference value :  6.23184e-04

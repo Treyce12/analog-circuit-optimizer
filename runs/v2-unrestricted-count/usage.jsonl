@@ -1,0 +1,28 @@
+{"event": "reserve", "provider": "local", "role": "simulation", "attempt": 1, "change_usd": 0.0}
+{"event": "finish", "provider": "local", "role": "simulation", "usage": {"completion_tokens": 86, "prompt_tokens": 744, "total_tokens": 830, "prompt_tokens_details": {"cached_tokens": 0}}, "error": null, "estimated_usd": 0.0, "change_usd": 0.0}
+{"event": "reserve", "provider": "local", "role": "critic", "attempt": 1, "change_usd": 0.0}
+{"event": "finish", "provider": "local", "role": "critic", "usage": {"completion_tokens": 82, "prompt_tokens": 738, "total_tokens": 820, "prompt_tokens_details": {"cached_tokens": 0}}, "error": null, "estimated_usd": 0.0, "change_usd": 0.0}
+{"event": "reserve", "provider": "local", "role": "reporter", "attempt": 1, "change_usd": 0.0}
+{"event": "finish", "provider": "local", "role": "reporter", "usage": {"completion_tokens": 60, "prompt_tokens": 806, "total_tokens": 866, "prompt_tokens_details": {"cached_tokens": 0}}, "error": null, "estimated_usd": 0.0, "change_usd": 0.0}
+{"event": "reserve", "provider": "local", "role": "planner", "attempt": 1, "change_usd": 0.0}
+{"event": "finish", "provider": "local", "role": "planner", "usage": {"completion_tokens": 70, "prompt_tokens": 9654, "total_tokens": 9724, "prompt_tokens_details": {"cached_tokens": 154}}, "error": null, "estimated_usd": 0.0, "change_usd": 0.0}
+{"event": "reserve", "provider": "local", "role": "simulation", "attempt": 1, "change_usd": 0.0}
+{"event": "finish", "provider": "local", "role": "simulation", "usage": {"completion_tokens": 132, "prompt_tokens": 736, "total_tokens": 868, "prompt_tokens_details": {"cached_tokens": 0}}, "error": null, "estimated_usd": 0.0, "change_usd": 0.0}
+{"event": "reserve", "provider": "local", "role": "critic", "attempt": 1, "change_usd": 0.0}
+{"event": "finish", "provider": "local", "role": "critic", "usage": {"completion_tokens": 149, "prompt_tokens": 730, "total_tokens": 879, "prompt_tokens_details": {"cached_tokens": 0}}, "error": null, "estimated_usd": 0.0, "change_usd": 0.0}
+{"event": "reserve", "provider": "local", "role": "reporter", "attempt": 1, "change_usd": 0.0}
+{"event": "finish", "provider": "local", "role": "reporter", "usage": {"completion_tokens": 147, "prompt_tokens": 863, "total_tokens": 1010, "prompt_tokens_details": {"cached_tokens": 0}}, "error": null, "estimated_usd": 0.0, "change_usd": 0.0}
+{"event": "reserve", "provider": "local", "role": "planner", "attempt": 1, "change_usd": 0.0}
+{"event": "finish", "provider": "local", "role": "planner", "usage": {"completion_tokens": 61, "prompt_tokens": 10850, "total_tokens": 10911, "prompt_tokens_details": {"cached_tokens": 154}}, "error": null, "estimated_usd": 0.0, "change_usd": 0.0}
+{"event": "reserve", "provider": "local", "role": "simulation", "attempt": 1, "change_usd": 0.0}
+{"event": "finish", "provider": "local", "role": "simulation", "usage": {"completion_tokens": 125, "prompt_tokens": 757, "total_tokens": 882, "prompt_tokens_details": {"cached_tokens": 0}}, "error": null, "estimated_usd": 0.0, "change_usd": 0.0}
+{"event": "reserve", "provider": "local", "role": "critic", "attempt": 1, "change_usd": 0.0}
+{"event": "finish", "provider": "local", "role": "critic", "usage": {"completion_tokens": 171, "prompt_tokens": 751, "total_tokens": 922, "prompt_tokens_details": {"cached_tokens": 0}}, "error": null, "estimated_usd": 0.0, "change_usd": 0.0}
+{"event": "reserve", "provider": "local", "role": "reporter", "attempt": 1, "change_usd": 0.0}
+{"event": "finish", "provider": "local", "role": "reporter", "usage": {"completion_tokens": 107, "prompt_tokens": 914, "total_tokens": 1021, "prompt_tokens_details": {"cached_tokens": 0}}, "error": null, "estimated_usd": 0.0, "change_usd": 0.0}
+{"event": "reserve", "provider": "local", "role": "simulation", "attempt": 1, "change_usd": 0.0}
+{"event": "finish", "provider": "local", "role": "simulation", "usage": {"completion_tokens": 164, "prompt_tokens": 736, "total_tokens": 900, "prompt_tokens_details": {"cached_tokens": 0}}, "error": null, "estimated_usd": 0.0, "change_usd": 0.0}
+{"event": "reserve", "provider": "local", "role": "critic", "attempt": 1, "change_usd": 0.0}
+{"event": "finish", "provider": "local", "role": "critic", "usage": {"completion_tokens": 149, "prompt_tokens": 730, "total_tokens": 879, "prompt_tokens_details": {"cached_tokens": 0}}, "error": null, "estimated_usd": 0.0, "change_usd": 0.0}
+{"event": "reserve", "provider": "local", "role": "reporter", "attempt": 1, "change_usd": 0.0}
+{"event": "finish", "provider": "local", "role": "reporter", "usage": {"completion_tokens": 147, "prompt_tokens": 863, "total_tokens": 1010, "prompt_tokens_details": {"cached_tokens": 0}}, "error": null, "estimated_usd": 0.0, "change_usd": 0.0}

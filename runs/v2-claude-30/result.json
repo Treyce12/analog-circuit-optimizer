@@ -1,0 +1,20 @@
+{
+  "mode": "hybrid",
+  "calls": 23,
+  "attempts": 40,
+  "selected_call": 17,
+  "final_call": 23,
+  "replay_ok": true,
+  "electrically_feasible": true,
+  "component_thermal": "unverified",
+  "full_compliance": false,
+  "frontier_calls": [
+    17
+  ],
+  "invalid_calls": [
+    9,
+    11,
+    15,
+    21
+  ]
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "part": "BD136",
+    "required": 2,
+    "kit": 0,
+    "additional": 2
+  },
+  {
+    "part": "BD135",
+    "required": 1,
+    "kit": 0,
+    "additional": 1
+  },
+  {
+    "part": "2N3906",
+    "required": 2,
+    "kit": 4,
+    "additional": 0
+  },
+  {
+    "part": "2N3904",
+    "required": 1,
+    "kit": 4,
+    "additional": 0
+  },
+  {
+    "part": "CD4007",
+    "required": 2,
+    "kit": 2,
+    "additional": 0
+  },
+  {
+    "part": "0.22 ohm fixed",
+    "required": 1,
+    "kit": 0,
+    "additional": 1
+  },
+  {
+    "part": "330 ohm fixed",
+    "required": 1,
+    "kit": 0,
+    "additional": 1
+  },
+  {
+    "part": "1000 ohm fixed",
+    "required": 1,
+    "kit": 8,
+    "additional": 0
+  },
+  {
+    "part": "3300 ohm fixed",
+    "required": 1,
+    "kit": 4,
+    "additional": 0
+  },
+  {
+    "part": "10000 ohm fixed",
+    "required": 3,
+    "kit": 8,
+    "additional": 0
+  },
+  {
+    "part": "68000 ohm fixed",
+    "required": 1,
+    "kit": 4,
+    "additional": 0
+  },
+  {
+    "part": "100000 ohm fixed",
+    "required": 1,
+    "kit": 4,
+    "additional": 0
+  },
+  {
+    "part": "220000 ohm fixed",
+    "required": 1,
+    "kit": 0,
+    "additional": 1
+  },
+  {
+    "part": "270000 ohm fixed",
+    "required": 4,
+    "kit": 0,
+    "additional": 4
+  },
+  {
+    "part": "10 pF Miller",
+    "required": 1,
+    "kit": 0,
+    "additional": 1
+  },
+  {
+    "part": "1 uF input",
+    "required": 1,
+    "kit": 0,
+    "additional": 1
+  },
+  {
+    "part": "8 ohm suitably rated load",
+    "required": 1,
+    "kit": 0,
+    "additional": 1
+  }
+]

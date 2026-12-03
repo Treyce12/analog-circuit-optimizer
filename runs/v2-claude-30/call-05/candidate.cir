@@ -1,0 +1,195 @@
+ECEN326 V2 loaded amplifier
+.include "device-models.inc"
+
+.subckt amplifier minus plus out front driver rail
+M1 mirror minus tail 0 CD4007N__MOS__1 L=10u W=170u Ad=8500p As=8500p Pd=440u Ps=440u NRD=0.1 NRS=0.1
+M2 x plus tail 0 CD4007N__MOS__1 L=10u W=170u Ad=8500p As=8500p Pd=440u Ps=440u NRD=0.1 NRS=0.1
+M3 mirror mirror front front CD4007P__MOS__1 L=10u W=360u Ad=18000p As=18000p Pd=820u Ps=820u NRS=0.54 NRD=0.54
+M4 x mirror front front CD4007P__MOS__1 L=10u W=360u Ad=18000p As=18000p Pd=820u Ps=820u NRS=0.54 NRD=0.54
+M5 bias bias 0 0 CD4007N__MOS__1 L=10u W=170u Ad=8500p As=8500p Pd=440u Ps=440u NRD=0.1 NRS=0.1
+M6 tail bias 0 0 CD4007N__MOS__1 L=10u W=170u Ad=8500p As=8500p Pd=440u Ps=440u NRD=0.1 NRS=0.1
+RB front bias 10000
+CM x out 10p
+Rlocal out x 68000
+R2 driver y 100000
+R3 driver drive 1000
+R1 driver sinkbase 330
+R5 rail emitter 0.22
+R6 sense 0 3300
+Q10 out drive emitter QBD136__BJT_PNP__1
+Q11 out drive emitter QBD136__BJT_PNP__1 m=5
+Q3 out sinkbase sense QBD135__BJT_NPN__1
+Q4 0 x y 2N3906__BJT_PNP__1
+Q5 0 y drive 2N3906__BJT_PNP__1
+Q6 sinkbase sense 0 2N3904__BJT_NPN__1
+.ends amplifier
+Vf front 0 4.5
+Vd driver 0 4.5
+Vo rail 0 4.5
+Vin src 0 dc 0 ac 1 sin(0 .5 10k)
+Escale port 0 src 0 1
+Vport port in 0
+C1 in cp 1u
+Rg cp minus 220000
+Rf fb minus 1080000
+Vtest out tap 0 ac 0
+Vsense tap fb 0
+Itest 0 tap 0 ac 0
+Rtop front ref 10k
+Rbottom ref 0 10k
+Xdut minus ref out front driver rail amplifier
+RL out 0 8
+* Separate replica keeps identical DC feedback and load. Exclude its rail powers.
+Vfr front2 0 4.5
+Vor rail2 0 4.5
+Xopen gm gp out2 front2 rail2 rail2 amplifier
+RLrep out2 0 8
+Rfr out2 minus2 1080000
+Rgr minus2 cp2 220000
+Cgr cp2 0 1u
+Rref1 front2 ref2 10k
+Rref2 ref2 0 10k
+Lbm minus2 gm 1e9
+Lbp ref2 gp 1e9
+Cgm gm acm 1
+Cgp gp acp 1
+Vgm acm 0 0 ac .5 180
+Vgp acp 0 0 ac .5
+.options reltol=1e-6 abstol=1e-12 vntol=1e-8 
+.control
+set noaskquit
+set wr_singlescale
+set numdgt=15
+save all @m.xdut.m1[id] @m.xdut.m2[id] @m.xdut.m3[id] @m.xdut.m4[id] @m.xdut.m5[id] @m.xdut.m6[id] @q.xdut.q10[ic] @q.xdut.q10[ib] @q.xdut.q11[ic] @q.xdut.q11[ib] @q.xdut.q3[ic] @q.xdut.q3[ib] @q.xdut.q4[ic] @q.xdut.q4[ib] @q.xdut.q5[ic] @q.xdut.q5[ib] @q.xdut.q6[ic] @q.xdut.q6[ib]
+op
+let z0 = 1*(v(xdut.mirror)-v(xdut.tail))*@m.xdut.m1[id]
+let z1 = @m.xdut.m1[id]
+let z2 = (v(xdut.mirror)-v(xdut.tail))
+let z3 = (v(minus)-v(xdut.tail))
+let z4 = 1*(v(xdut.x)-v(xdut.tail))*@m.xdut.m2[id]
+let z5 = @m.xdut.m2[id]
+let z6 = (v(xdut.x)-v(xdut.tail))
+let z7 = (v(ref)-v(xdut.tail))
+let z8 = -1*(v(xdut.mirror)-v(front))*@m.xdut.m3[id]
+let z9 = @m.xdut.m3[id]
+let z10 = (v(xdut.mirror)-v(front))
+let z11 = (v(xdut.mirror)-v(front))
+let z12 = -1*(v(xdut.x)-v(front))*@m.xdut.m4[id]
+let z13 = @m.xdut.m4[id]
+let z14 = (v(xdut.x)-v(front))
+let z15 = (v(xdut.mirror)-v(front))
+let z16 = 1*(v(xdut.bias)-0)*@m.xdut.m5[id]
+let z17 = @m.xdut.m5[id]
+let z18 = (v(xdut.bias)-0)
+let z19 = (v(xdut.bias)-0)
+let z20 = 1*(v(xdut.tail)-0)*@m.xdut.m6[id]
+let z21 = @m.xdut.m6[id]
+let z22 = (v(xdut.tail)-0)
+let z23 = (v(xdut.bias)-0)
+let z24 = 1*(v(out)-v(xdut.emitter))*@q.xdut.q10[ic]+(v(xdut.drive)-v(xdut.emitter))*@q.xdut.q10[ib]
+let z25 = @q.xdut.q10[ic]
+let z26 = (v(out)-v(xdut.emitter))
+let z27 = (v(xdut.drive)-v(xdut.emitter))
+let z28 = 1*(v(out)-v(xdut.emitter))*@q.xdut.q11[ic]+(v(xdut.drive)-v(xdut.emitter))*@q.xdut.q11[ib]
+let z29 = @q.xdut.q11[ic]
+let z30 = (v(out)-v(xdut.emitter))
+let z31 = (v(xdut.drive)-v(xdut.emitter))
+let z32 = 1*(v(out)-v(xdut.sense))*@q.xdut.q3[ic]+(v(xdut.sinkbase)-v(xdut.sense))*@q.xdut.q3[ib]
+let z33 = @q.xdut.q3[ic]
+let z34 = (v(out)-v(xdut.sense))
+let z35 = (v(xdut.sinkbase)-v(xdut.sense))
+let z36 = 1*(0-v(xdut.y))*@q.xdut.q4[ic]+(v(xdut.x)-v(xdut.y))*@q.xdut.q4[ib]
+let z37 = @q.xdut.q4[ic]
+let z38 = (0-v(xdut.y))
+let z39 = (v(xdut.x)-v(xdut.y))
+let z40 = 1*(0-v(xdut.drive))*@q.xdut.q5[ic]+(v(xdut.y)-v(xdut.drive))*@q.xdut.q5[ib]
+let z41 = @q.xdut.q5[ic]
+let z42 = (0-v(xdut.drive))
+let z43 = (v(xdut.y)-v(xdut.drive))
+let z44 = 1*(v(xdut.sinkbase)-0)*@q.xdut.q6[ic]+(v(xdut.sense)-0)*@q.xdut.q6[ib]
+let z45 = @q.xdut.q6[ic]
+let z46 = (v(xdut.sinkbase)-0)
+let z47 = (v(xdut.sense)-0)
+wrdata mos_regions.dat @m.xdut.m1[vdsat] @m.xdut.m1[vth] @m.xdut.m2[vdsat] @m.xdut.m2[vth] @m.xdut.m3[vdsat] @m.xdut.m3[vth] @m.xdut.m4[vdsat] @m.xdut.m4[vth] @m.xdut.m5[vdsat] @m.xdut.m5[vth] @m.xdut.m6[vdsat] @m.xdut.m6[vth]
+wrdata op.dat v(in) v(out) i(Vf) i(Vd) i(Vo) i(Vport) v(out2) v(xdut.x) v(xdut.mirror) v(xdut.tail) v(xdut.bias) z0 z1 z2 z3 z4 z5 z6 z7 z8 z9 z10 z11 z12 z13 z14 z15 z16 z17 z18 z19 z20 z21 z22 z23 z24 z25 z26 z27 z28 z29 z30 z31 z32 z33 z34 z35 z36 z37 z38 z39 z40 z41 z42 z43 z44 z45 z46 z47
+ac dec 60 10 100meg
+let ad=v(out2)/(v(gp)-v(gm))
+let z=v(in)/i(Vport)
+wrdata ac.dat mag(ad) ph(ad) mag(v(out)/v(in)) real(z) imag(z)
+let clmag=mag(v(out)/v(in))
+meas ac gain10 find clmag at=10k
+let drive_factor=min(2.0,max(1.1,4.16/gain10))
+set swingfactor=$&drive_factor
+alter @vgm[acphase]=0
+ac dec 60 10 100meg
+wrdata common.dat mag(v(out2)/v(gp))
+alter @vin[acmag]=0
+alter @vtest[acmag]=1
+ac dec 60 10 100meg
+let tv=-v(out)/v(fb)
+wrdata tv.dat real(tv) imag(tv)
+alter @vtest[acmag]=0
+alter @itest[acmag]=1
+ac dec 60 10 100meg
+let ti=-i(vtest)/i(vsense)
+wrdata ti.dat real(ti) imag(ti)
+tran .1u 1m 0 .1u
+let z0 = 1*(v(xdut.mirror)-v(xdut.tail))*@m.xdut.m1[id]
+let z1 = @m.xdut.m1[id]
+let z2 = (v(xdut.mirror)-v(xdut.tail))
+let z3 = (v(minus)-v(xdut.tail))
+let z4 = 1*(v(xdut.x)-v(xdut.tail))*@m.xdut.m2[id]
+let z5 = @m.xdut.m2[id]
+let z6 = (v(xdut.x)-v(xdut.tail))
+let z7 = (v(ref)-v(xdut.tail))
+let z8 = -1*(v(xdut.mirror)-v(front))*@m.xdut.m3[id]
+let z9 = @m.xdut.m3[id]
+let z10 = (v(xdut.mirror)-v(front))
+let z11 = (v(xdut.mirror)-v(front))
+let z12 = -1*(v(xdut.x)-v(front))*@m.xdut.m4[id]
+let z13 = @m.xdut.m4[id]
+let z14 = (v(xdut.x)-v(front))
+let z15 = (v(xdut.mirror)-v(front))
+let z16 = 1*(v(xdut.bias)-0)*@m.xdut.m5[id]
+let z17 = @m.xdut.m5[id]
+let z18 = (v(xdut.bias)-0)
+let z19 = (v(xdut.bias)-0)
+let z20 = 1*(v(xdut.tail)-0)*@m.xdut.m6[id]
+let z21 = @m.xdut.m6[id]
+let z22 = (v(xdut.tail)-0)
+let z23 = (v(xdut.bias)-0)
+let z24 = 1*(v(out)-v(xdut.emitter))*@q.xdut.q10[ic]+(v(xdut.drive)-v(xdut.emitter))*@q.xdut.q10[ib]
+let z25 = @q.xdut.q10[ic]
+let z26 = (v(out)-v(xdut.emitter))
+let z27 = (v(xdut.drive)-v(xdut.emitter))
+let z28 = 1*(v(out)-v(xdut.emitter))*@q.xdut.q11[ic]+(v(xdut.drive)-v(xdut.emitter))*@q.xdut.q11[ib]
+let z29 = @q.xdut.q11[ic]
+let z30 = (v(out)-v(xdut.emitter))
+let z31 = (v(xdut.drive)-v(xdut.emitter))
+let z32 = 1*(v(out)-v(xdut.sense))*@q.xdut.q3[ic]+(v(xdut.sinkbase)-v(xdut.sense))*@q.xdut.q3[ib]
+let z33 = @q.xdut.q3[ic]
+let z34 = (v(out)-v(xdut.sense))
+let z35 = (v(xdut.sinkbase)-v(xdut.sense))
+let z36 = 1*(0-v(xdut.y))*@q.xdut.q4[ic]+(v(xdut.x)-v(xdut.y))*@q.xdut.q4[ib]
+let z37 = @q.xdut.q4[ic]
+let z38 = (0-v(xdut.y))
+let z39 = (v(xdut.x)-v(xdut.y))
+let z40 = 1*(0-v(xdut.drive))*@q.xdut.q5[ic]+(v(xdut.y)-v(xdut.drive))*@q.xdut.q5[ib]
+let z41 = @q.xdut.q5[ic]
+let z42 = (0-v(xdut.drive))
+let z43 = (v(xdut.y)-v(xdut.drive))
+let z44 = 1*(v(xdut.sinkbase)-0)*@q.xdut.q6[ic]+(v(xdut.sense)-0)*@q.xdut.q6[ib]
+let z45 = @q.xdut.q6[ic]
+let z46 = (v(xdut.sinkbase)-0)
+let z47 = (v(xdut.sense)-0)
+wrdata required.dat v(in) v(out) i(Vf) i(Vd) i(Vo) i(Vport) z0 z1 z2 z3 z4 z5 z6 z7 z8 z9 z10 z11 z12 z13 z14 z15 z16 z17 z18 z19 z20 z21 z22 z23 z24 z25 z26 z27 z28 z29 z30 z31 z32 z33 z34 z35 z36 z37 z38 z39 z40 z41 z42 z43 z44 z45 z46 z47
+fourier 10k v(out)
+alter @escale[gain]=$swingfactor
+tran .1u 1m 0 .1u
+wrdata swing.dat v(in) v(out)
+alter @escale[gain]=0.01
+tran .1u 1m 0 .1u
+wrdata small.dat v(in) v(out)
+quit
+.endc
+.end

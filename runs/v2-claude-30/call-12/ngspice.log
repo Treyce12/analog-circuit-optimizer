@@ -1,0 +1,250 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ecen326 v2 loaded amplifier
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 421
+gain10              =  4.18249e+00
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 421
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 421
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 421
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+front                                      4.5
+driver                                     4.5
+rail                                       4.5
+src                                          0
+port                                         0
+in                                           0
+cp                                     2.25667
+minus                                  2.25667
+fb                                     2.25667
+out                                    2.25667
+tap                                    2.25667
+ref                                       2.25
+xdut.mirror                            2.29847
+xdut.tail                             0.379885
+xdut.x                                 2.45747
+xdut.bias                              2.01025
+xdut.y                                 3.06351
+xdut.drive                              3.7838
+xdut.sinkbase                          1.29134
+xdut.emitter                           4.47164
+xdut.sense                            0.717749
+front2                                     4.5
+rail2                                      4.5
+xopen.mirror                           2.29847
+gm                                     2.25667
+xopen.tail                            0.379885
+xopen.x                                2.45747
+gp                                        2.25
+xopen.bias                             2.01025
+out2                                   2.25667
+xopen.y                                3.06351
+xopen.drive                             3.7838
+xopen.sinkbase                         1.29134
+xopen.emitter                          4.47164
+xopen.sense                           0.717749
+minus2                                 2.25667
+cp2                                    2.25667
+ref2                                      2.25
+acm                                          0
+acp                                          0
+lbp#branch                                   0
+lbm#branch                                   0
+escale#branch                                0
+vgp#branch                                   0
+vgm#branch                                   0
+vor#branch                           -0.291178
+vfr#branch                        -0.000690295
+vsense#branch                      1.05056e-13
+vtest#branch                       1.05056e-13
+vport#branch                                 0
+vin#branch                                   0
+vo#branch                             -0.28362
+vd#branch                          -0.00755751
+vf#branch                         -0.000690295
+
+ Reference value :  9.17793e-04
+
+No. of Data Rows : 10899
+Fourier analysis for v(out):
+  No. Harmonics: 10, THD: 0.127577 %, Gridsize: 200, Interpolation Degree: 1, No. Periods: 1
+
+Harmonic Frequency            Magnitude            Phase                Norm. Mag            Norm. Phase         
+-------- ---------            ---------            -----                ---------            -----------         
+ 0       0                    2.25752921378164     0                    0                    0                   
+ 1       10000                2.08714035996559     179.53359657293      1                    0                   
+ 2       20000                0.00114084119092734  -85.358484219321     0.000546604920689738 -264.89208079225    
+ 3       30000                0.00215571964691502  -170.39631158921     0.00103285801389541  -349.92990816214    
+ 4       40000                0.000370707922745504 100.909049046714     0.000177615233673894 -78.624547526216    
+ 5       50000                0.000777711071537591 14.2423567135697     0.000372620397964233 -165.29123985936    
+ 6       60000                0.000185586164020562 111.317789796107     8.89188708054217e-05 -68.215806776823    
+ 7       70000                0.000419107150991783 -162.11590888903     0.000200804487820212 -341.64950546196    
+ 8       80000                0.000258302748765827 -68.115625522967     0.000123759165277263 -247.6492220959     
+ 9       90000                0.000349788488139594 23.9830367267169     0.000167592220843912 -155.55055984621    
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+front                                      4.5
+driver                                     4.5
+rail                                       4.5
+src                                          0
+port                                         0
+in                                           0
+cp                                     2.25667
+minus                                  2.25667
+fb                                     2.25667
+out                                    2.25667
+tap                                    2.25667
+ref                                       2.25
+xdut.mirror                            2.29847
+xdut.tail                             0.379885
+xdut.x                                 2.45747
+xdut.bias                              2.01025
+xdut.y                                 3.06351
+xdut.drive                              3.7838
+xdut.sinkbase                          1.29134
+xdut.emitter                           4.47164
+xdut.sense                            0.717749
+front2                                     4.5
+rail2                                      4.5
+xopen.mirror                           2.29847
+gm                                     2.25667
+xopen.tail                            0.379885
+xopen.x                                2.45747
+gp                                        2.25
+xopen.bias                             2.01025
+out2                                   2.25667
+xopen.y                                3.06351
+xopen.drive                             3.7838
+xopen.sinkbase                         1.29134
+xopen.emitter                          4.47164
+xopen.sense                           0.717749
+minus2                                 2.25667
+cp2                                    2.25667
+ref2                                      2.25
+acm                                          0
+acp                                          0
+lbp#branch                                   0
+lbm#branch                                   0
+escale#branch                                0
+vgp#branch                                   0
+vgm#branch                                   0
+vor#branch                           -0.291178
+vfr#branch                        -0.000690295
+vsense#branch                      1.05056e-13
+vtest#branch                       1.05056e-13
+vport#branch                                 0
+vin#branch                                   0
+vo#branch                             -0.28362
+vd#branch                          -0.00755751
+vf#branch                         -0.000690295
+
+ Reference value :  1.37684e-04
+ Reference value :  8.72009e-04
+
+No. of Data Rows : 11526
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+front                                      4.5
+driver                                     4.5
+rail                                       4.5
+src                                          0
+port                                         0
+in                                           0
+cp                                     2.25667
+minus                                  2.25667
+fb                                     2.25667
+out                                    2.25667
+tap                                    2.25667
+ref                                       2.25
+xdut.mirror                            2.29847
+xdut.tail                             0.379885
+xdut.x                                 2.45747
+xdut.bias                              2.01025
+xdut.y                                 3.06351
+xdut.drive                              3.7838
+xdut.sinkbase                          1.29134
+xdut.emitter                           4.47164
+xdut.sense                            0.717749
+front2                                     4.5
+rail2                                      4.5
+xopen.mirror                           2.29847
+gm                                     2.25667
+xopen.tail                            0.379885
+xopen.x                                2.45747
+gp                                        2.25
+xopen.bias                             2.01025
+out2                                   2.25667
+xopen.y                                3.06351
+xopen.drive                             3.7838
+xopen.sinkbase                         1.29134
+xopen.emitter                          4.47164
+xopen.sense                           0.717749
+minus2                                 2.25667
+cp2                                    2.25667
+ref2                                      2.25
+acm                                          0
+acp                                          0
+lbp#branch                                   0
+lbm#branch                                   0
+escale#branch                                0
+vgp#branch                                   0
+vgm#branch                                   0
+vor#branch                           -0.291178
+vfr#branch                        -0.000690295
+vsense#branch                      1.05056e-13
+vtest#branch                       1.05056e-13
+vport#branch                                 0
+vin#branch                                   0
+vo#branch                             -0.28362
+vd#branch                          -0.00755751
+vf#branch                         -0.000690295
+
+
+No. of Data Rows : 10010
+ngspice-47 done

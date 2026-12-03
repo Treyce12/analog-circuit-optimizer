@@ -1,0 +1,16 @@
+{
+  "mode": "local-only",
+  "calls": 4,
+  "attempts": 2,
+  "selected_call": 2,
+  "final_call": 4,
+  "replay_ok": true,
+  "electrically_feasible": true,
+  "component_thermal": "unverified",
+  "full_compliance": false,
+  "frontier_calls": [
+    2,
+    3
+  ],
+  "invalid_calls": []
+}

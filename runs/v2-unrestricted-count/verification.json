@@ -1,0 +1,32 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "ngspice_sha256": "22d5cae2bd32b2e39157a8d27bf457122f68285b72a9ebefdf41551b628233ab",
+  "ngspice_version": 47,
+  "checks": [
+    {
+      "call": 1,
+      "netlist_sha256": "919e6d136fe48107ce02c7f408eb8d0d6b7b3e1136bf90f1d323fb74cdca561c",
+      "raw_metrics_recalculated": true
+    },
+    {
+      "call": 2,
+      "netlist_sha256": "6df1ccab0f29c9f9b70a14c238f28a48d6e835f54e6e6965872ccb14df7f5437",
+      "raw_metrics_recalculated": true
+    },
+    {
+      "call": 3,
+      "netlist_sha256": "dd81cb57162e7be026e6b80aa59ef658189c7cf8f2afa9fe22831c209f5f1e4c",
+      "raw_metrics_recalculated": true
+    },
+    {
+      "call": 4,
+      "netlist_sha256": "6df1ccab0f29c9f9b70a14c238f28a48d6e835f54e6e6965872ccb14df7f5437",
+      "raw_metrics_recalculated": true
+    }
+  ],
+  "local_requests": 14,
+  "claude_requests": 0,
+  "source_revision": "V2 with uncapped positive integer device count",
+  "model_library": "Multisim components.cir; all nine model fixtures passed",
+  "tests_passed": 13
+}
