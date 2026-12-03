@@ -13,7 +13,7 @@
 | Raw DC, AC, return ratio and transient data | [v2.1.0 release asset](https://github.com/Treyce12/analog-circuit-optimizer/releases/tag/v2.1.0), restored into the original run layout |
 | Independent final replay | Hybrid calls 17 and 23; local calls 2 and 4; scripts/reproduce.py |
 
-D8 is reproducible **with the matching separately obtained model export**. A reviewer without that export can independently inspect the traces, check performance and regenerate figures. Authenticated read access is required for this private repository and release. No software license or third-party model rights have been inferred.
+D8 is reproducible **with the matching separately obtained model export**. A reviewer without that export can independently inspect the traces, check performance and regenerate figures. The repository and release traces are publicly accessible. No software license or third-party model rights have been inferred.
 
 ## Audit and publication boundary
 

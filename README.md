@@ -82,3 +82,10 @@ The 24-output-device simulation assumes identical current sharing. Physical oper
 | `scripts/`, `tests/`, `docs/` | Replay and archive utilities, automated tests, setup and verification |
 
 No software or model redistribution license is granted by this repository. [D8 checklist and publication record](docs/publication.md)
+
+## Contributors
+
+- **Treyce Tiemann** — Multi-agent AI architecture, Python orchestration, automated SPICE simulation, circuit optimization, and numerical verification.
+- **Cameron Harrison** — Original amplifier design, Multisim simulations, circuit implementation, and laboratory testing.
+
+Developed for ECEN 326 at Texas A&M University, Fall 2026.

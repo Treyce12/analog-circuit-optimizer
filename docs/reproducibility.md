@@ -4,11 +4,10 @@ Use Windows 11, 64-bit Python 3.12, Git, and native ngspice 47 for the reference
 
 ## 1. Install the software
 
-For this private repository, authenticate to an account with access. GitHub CLI is used below for the private release asset.
+Clone the public repository and install the pinned Python dependencies.
 
 ```powershell
-gh auth login
-gh repo clone Treyce12/analog-circuit-optimizer
+git clone https://github.com/Treyce12/analog-circuit-optimizer.git
 cd analog-circuit-optimizer
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -26,11 +25,11 @@ $env:NGSPICE_EXE = "C:\Spice64\bin\ngspice_con.exe"
 
 ## 2. Obtain the experimental inputs
 
-**Archived traces.** Download the private release asset to regenerate reports or run the archive-based tests. The restore utility checks SHA-256 before extracting only the reference DAT files into their corresponding run folders.
+**Archived traces.** Download the public release asset to regenerate reports or run the archive-based tests. The restore utility checks SHA-256 before extracting only the reference DAT files into their corresponding run folders.
 
 ```powershell
 New-Item -ItemType Directory -Force work | Out-Null
-gh release download v2.1.0 --repo Treyce12/analog-circuit-optimizer --pattern ngspice-traces-v2.zip --dir work
+curl.exe --fail --location --output work/ngspice-traces-v2.zip https://github.com/Treyce12/analog-circuit-optimizer/releases/download/v2.1.0/ngspice-traces-v2.zip
 python scripts/restore_traces.py work/ngspice-traces-v2.zip
 ```
 
