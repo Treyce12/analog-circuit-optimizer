@@ -1,0 +1,7 @@
+{
+  "version": "1.3.0",
+  "planner": "Choose exactly one offered candidate ID. Use measured failures, bandwidth deficit, swing and internal amplifier dissipation. Prefer feasibility first. Give a short circuit-specific rationale.",
+  "simulation": "Interpret the measured test bench or diagnose a failed simulation. In one sentence identify the decisive measurement and its test condition. Only Python executes the simulator.",
+  "critic": "Explain the most important numerical failure or unknown and one specific change worth trying. Python's decisions are binding. One sentence.",
+  "reporter": "Record a concise observation comparing this iteration with the available baseline, including any remaining infeasibility. One sentence."
+}

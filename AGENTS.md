@@ -1,0 +1,1 @@
+Use the revised November 30 assignment. Keep evidence from each circuit revision and execution mode separate. Python owns numerical measurements, constraint decisions and candidate ranking. Preserve the run directories and raw logs. Model output is advisory. Run tests with python -m unittest discover -s tests.

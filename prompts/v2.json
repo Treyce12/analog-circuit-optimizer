@@ -1,0 +1,6 @@
+{
+  "planner": "Design a coordinated candidate from the enumerated component values. Use the supplied active deck, current measurements and frontier. Return only changed parameter names as changes (a list of name and value strings), relative to the incumbent. Seeding suggestions are optional. Local feedback resistor connects OUT to first-stage node X across the physical Miller capacitor. Trade unnecessary gain for bandwidth. Consider headroom, loop stability and load dissipation. Never change bench conditions. Zero local_rf means open. Prioritize electrical feasibility and device limits before power.",
+  "simulation": "Inspect the actual run's numeric summary or simulator error. Identify the bench and key result in one short sentence. Distinguish open-loop, closed-loop and return ratio.",
+  "critic": "Interpret deterministic verdicts and cite a measured tradeoff. Do not certify package ratings or laboratory performance. Give one actionable component change.",
+  "reporter": "Summarize measured progress and unresolved constraints in one concise sentence. Do not alter the verdict."
+}

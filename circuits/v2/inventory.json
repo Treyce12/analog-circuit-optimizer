@@ -1,0 +1,321 @@
+{
+  "file": "ECEN 326 part list (1).xlsx",
+  "sha256": "dd410798e823fad9c9e7f7479ae7e2431b67dfa356f0ef1dd30fa77e044f13fa",
+  "parts": [
+    {
+      "row": 4,
+      "value": "BREADBOARD",
+      "type": "Breadboard",
+      "quantity": 1,
+      "part": "B01EV640I6"
+    },
+    {
+      "row": 5,
+      "value": "0.1 \u00b5F",
+      "type": "Capacitor",
+      "quantity": 2,
+      "part": "K104K15X7RF5TL2"
+    },
+    {
+      "row": 6,
+      "value": "0.22 \u00b5F",
+      "type": "Capacitor",
+      "quantity": 2,
+      "part": "K224M20X7RF53H5"
+    },
+    {
+      "row": 7,
+      "value": "0.47 \u00b5F",
+      "type": "Capacitor",
+      "quantity": 2,
+      "part": "K474K20X7RF5TH5"
+    },
+    {
+      "row": 8,
+      "value": "1 nF",
+      "type": "Capacitor",
+      "quantity": 2,
+      "part": "F102K43Y5RP6UK5R"
+    },
+    {
+      "row": 9,
+      "value": "10 nF",
+      "type": "Capacitor",
+      "quantity": 2,
+      "part": "D103K43Y5PH6TJ5R"
+    },
+    {
+      "row": 10,
+      "value": "10 \u00b5F",
+      "type": "Capacitor",
+      "quantity": 4,
+      "part": "FG26X7R1E106KRT06"
+    },
+    {
+      "row": 11,
+      "value": "100 pF",
+      "type": "Capacitor",
+      "quantity": 2,
+      "part": "K101J15C0GH5UH5"
+    },
+    {
+      "row": 12,
+      "value": "33 nF",
+      "type": "Capacitor",
+      "quantity": 2,
+      "part": "K333K15X7RF5TL2"
+    },
+    {
+      "row": 13,
+      "value": "4.7 nF",
+      "type": "Capacitor",
+      "quantity": 2,
+      "part": "S472M39Z5UN63J5R"
+    },
+    {
+      "row": 14,
+      "value": "47 nF",
+      "type": "Capacitor",
+      "quantity": 2,
+      "part": "K473K15X0UF53H5H"
+    },
+    {
+      "row": 15,
+      "value": "1N4006",
+      "type": "Diode",
+      "quantity": 4,
+      "part": "1N4006-E3/54"
+    },
+    {
+      "row": 16,
+      "value": "1N4148",
+      "type": "Diode",
+      "quantity": 4,
+      "part": "1N4148"
+    },
+    {
+      "row": 17,
+      "value": "CD4007",
+      "type": "IC",
+      "quantity": 2,
+      "part": "CD4007UBEE4"
+    },
+    {
+      "row": 18,
+      "value": "UA741CN",
+      "type": "IC",
+      "quantity": 4,
+      "part": "LM741CN"
+    },
+    {
+      "row": 19,
+      "value": "100k POT",
+      "type": "Potentiometer",
+      "quantity": 1,
+      "part": "3386P-1-104LF"
+    },
+    {
+      "row": 20,
+      "value": 10,
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-10-RC"
+    },
+    {
+      "row": 21,
+      "value": 22,
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-22-RC"
+    },
+    {
+      "row": 22,
+      "value": 47,
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-47-RC"
+    },
+    {
+      "row": 23,
+      "value": 100,
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-100-RC"
+    },
+    {
+      "row": 24,
+      "value": 220,
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-220-RC"
+    },
+    {
+      "row": 25,
+      "value": 470,
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-470-RC"
+    },
+    {
+      "row": 26,
+      "value": "1.2k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-1.2K-RC"
+    },
+    {
+      "row": 27,
+      "value": "1.5k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-1.5K-RC"
+    },
+    {
+      "row": 28,
+      "value": "1.8k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-1.8K-RC"
+    },
+    {
+      "row": 29,
+      "value": "100k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-100K-RC"
+    },
+    {
+      "row": 30,
+      "value": "10k",
+      "type": "Resistor",
+      "quantity": 8,
+      "part": "291-10K-RC"
+    },
+    {
+      "row": 31,
+      "value": "15k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-15K-RC"
+    },
+    {
+      "row": 32,
+      "value": "1k",
+      "type": "Resistor",
+      "quantity": 8,
+      "part": "291-1K-RC"
+    },
+    {
+      "row": 33,
+      "value": "2.2k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-2.2K-RC"
+    },
+    {
+      "row": 34,
+      "value": "2.7k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-2.7K-RC"
+    },
+    {
+      "row": 35,
+      "value": "22k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-22K-RC"
+    },
+    {
+      "row": 36,
+      "value": "3.3k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-3.3K-RC"
+    },
+    {
+      "row": 37,
+      "value": "33k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-33K-RC"
+    },
+    {
+      "row": 38,
+      "value": "4.7k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-4.7K-RC"
+    },
+    {
+      "row": 39,
+      "value": "47k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-47K-RC"
+    },
+    {
+      "row": 40,
+      "value": "5.6k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-5.6K-RC"
+    },
+    {
+      "row": 41,
+      "value": "56k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-56K-RC"
+    },
+    {
+      "row": 42,
+      "value": "6.8k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-6.8K-RC"
+    },
+    {
+      "row": 43,
+      "value": "68k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-68K-RC"
+    },
+    {
+      "row": 44,
+      "value": "8.2k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-8.2K-RC"
+    },
+    {
+      "row": 45,
+      "value": "82k",
+      "type": "Resistor",
+      "quantity": 4,
+      "part": "291-82K-RC"
+    },
+    {
+      "row": 46,
+      "value": "2N3904",
+      "type": "Transistor",
+      "quantity": 4,
+      "part": "2N3904-AP"
+    },
+    {
+      "row": 47,
+      "value": "2N7000",
+      "type": "Transistor",
+      "quantity": 2,
+      "part": "2N7000BU"
+    },
+    {
+      "row": 48,
+      "value": "2N3906",
+      "type": "Transistor",
+      "quantity": 4,
+      "part": "2N3906-AP"
+    }
+  ]
+}

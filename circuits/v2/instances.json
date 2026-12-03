@@ -1,0 +1,83 @@
+{
+  "2N2907A__BJT_PNP__1": [
+    "qQ6",
+    "Q6_OPEN_C",
+    "Q6_OPEN_B",
+    "Q6_OPEN_E",
+    "2N2907A__BJT_PNP__1"
+  ],
+  "2N2222A__BJT_NPN__1": [
+    "qQ5",
+    "Q5_OPEN_C",
+    "Q5_OPEN_B",
+    "Q5_OPEN_E",
+    "2N2222A__BJT_NPN__1"
+  ],
+  "QBD136__BJT_PNP__1": [
+    "qQ4",
+    "Q4_OPEN_C",
+    "Q4_OPEN_B",
+    "Q4_OPEN_E",
+    "QBD136__BJT_PNP__1"
+  ],
+  "QBD135__BJT_NPN__1": [
+    "qQ3",
+    "Q3_OPEN_C",
+    "Q3_OPEN_B",
+    "Q3_OPEN_E",
+    "QBD135__BJT_NPN__1"
+  ],
+  "2N3906__BJT_PNP__1": [
+    "qQ2",
+    "Q2_OPEN_C",
+    "Q2_OPEN_B",
+    "Q2_OPEN_E",
+    "2N3906__BJT_PNP__1"
+  ],
+  "2N3904__BJT_NPN__1": [
+    "qQ1",
+    "Q1_OPEN_C",
+    "Q1_OPEN_B",
+    "Q1_OPEN_E",
+    "2N3904__BJT_NPN__1"
+  ],
+  "2N7000/ON__MOS__1": [
+    "xM3",
+    "M3_OPEN_D",
+    "M3_OPEN_G",
+    "M3_OPEN_S",
+    "2N7000/ON__MOS__1"
+  ],
+  "CD4007P__MOS__1": [
+    "mM2",
+    "M2_OPEN_D",
+    "M2_OPEN_G",
+    "M2_OPEN_S",
+    "M2_OPEN_SUB",
+    "CD4007P__MOS__1",
+    "L=10u",
+    "W=360u",
+    "Ad=18000p",
+    "As=18000p",
+    "Pd=820u",
+    "Ps=820u",
+    "NRS=0.54",
+    "NRD=0.54"
+  ],
+  "CD4007N__MOS__1": [
+    "mM1",
+    "M1_OPEN_D",
+    "M1_OPEN_G",
+    "M1_OPEN_S",
+    "M1_OPEN_SUB",
+    "CD4007N__MOS__1",
+    "L=10u",
+    "W=170u",
+    "Ad=8500p",
+    "As=8500p",
+    "Pd=440u",
+    "Ps=440u",
+    "NRD=0.1",
+    "NRS=0.1"
+  ]
+}

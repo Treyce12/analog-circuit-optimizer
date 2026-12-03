@@ -1,0 +1,22 @@
+{
+  "profile": "Figure 1 reconstruction with Nov 25 model cards",
+  "baseline": {
+    "cm_pf": 47,
+    "rb_ohm": 33000,
+    "r2_ohm": 100000,
+    "vcc_v": 5
+  },
+  "choices": {
+    "cm_pf": [10, 22, 47, 68, 100],
+    "rb_ohm": [22000, 33000, 47000, 68000],
+    "r2_ohm": [33000, 68000, 100000],
+    "vcc_v": [4.5, 4.75, 5]
+  },
+  "max_calls": 30,
+  "max_attempts": 35,
+  "load_ohm": 8,
+  "input_peak_v": 0.5,
+  "tone_hz": 10000,
+  "feedback_ohm": 880000,
+  "input_ohm": 220000
+}
